@@ -20291,3 +20291,510 @@ a.vft-contact-item:hover .vft-green-icon {
     }
 
 }
+
+
+
+/* ============================================
+   POORNIMA - SHORT INTRODUCTION
+============================================ */
+
+.poornima-about-intro {
+    margin: 16px 0 25px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #475569;
+    font-weight: 500;
+}
+
+.poornima-about-intro strong {
+    color: #0f2945;
+    font-weight: 800;
+}
+
+
+/* ============================================
+   PREMIUM FEATURE GRID
+============================================ */
+
+.poornima-about-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 25px 0;
+}
+
+
+/* ============================================
+   FEATURE CARDS
+============================================ */
+
+.poornima-about-feature {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    padding: 20px 15px;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #f4f7fb
+    );
+
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    transition:
+        translate 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+
+/* ANIMATED BOTTOM LINE */
+
+.poornima-about-feature::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #f97316,
+        #fbbf24
+    );
+
+    transition: width 0.45s ease;
+}
+
+.poornima-about-feature:hover::after {
+    width: 100%;
+}
+
+.poornima-about-feature:hover {
+    translate: 0 -5px;
+
+    border-color: #fdba74;
+
+    box-shadow: 0 12px 30px rgba(15, 41, 69, 0.09);
+}
+
+
+/* ============================================
+   FEATURE ICONS
+============================================ */
+
+.poornima-feature-icon {
+    position: relative;
+
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #fff0e3;
+    color: #ea580c;
+
+    border-radius: 12px;
+
+    font-size: 20px;
+
+    transition:
+        background 0.4s ease,
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.poornima-about-feature:hover .poornima-feature-icon {
+    background: #ea580c;
+    color: #ffffff;
+
+    transform: rotate(-8deg) scale(1.08);
+}
+
+
+/* ALTERNATIVE ICON COLORS */
+
+.poornima-about-feature:nth-child(even) .poornima-feature-icon {
+    background: #e6eef8;
+    color: #153e68;
+}
+
+.poornima-about-feature:nth-child(even):hover .poornima-feature-icon {
+    background: #153e68;
+    color: #ffffff;
+}
+
+
+/* ============================================
+   FEATURE CONTENT
+============================================ */
+
+.poornima-feature-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.poornima-feature-content h4 {
+    margin: 0 0 8px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    color: #0f2945;
+
+    line-height: 1.4;
+}
+
+.poornima-feature-content span {
+    display: block;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: #64748b;
+}
+
+.poornima-feature-content strong {
+    font-weight: 700;
+    color: #263c53;
+}
+
+
+/* ============================================
+   SUITABLE APPLICATIONS BOX
+============================================ */
+
+.poornima-application-box {
+    position: relative;
+
+    margin: 25px 0;
+    padding: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #eff6ff,
+        #f8fafc
+    );
+
+    border-left: 4px solid #f97316;
+    border-radius: 0 14px 14px 0;
+}
+
+.poornima-application-box h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 0 0 17px;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    color: #0f2945;
+}
+
+.poornima-application-box h4 i {
+    color: #16a34a;
+    font-size: 19px;
+}
+
+
+/* ============================================
+   PREMIUM APPLICATION TAGS
+============================================ */
+
+.poornima-application-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.poornima-application-tags span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 9px 13px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe5ef;
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    color: #263c53;
+
+    transition: all 0.35s ease;
+}
+
+.poornima-application-tags span i {
+    color: #ea580c;
+    font-size: 12px;
+}
+
+.poornima-application-tags span:hover {
+    background: #0f2945;
+    color: #ffffff;
+    border-color: #0f2945;
+
+    transform: translateY(-3px);
+}
+
+.poornima-application-tags span:hover i {
+    color: #fdba74;
+}
+
+
+/* ============================================
+   LOCAL SERVICE INFORMATION
+============================================ */
+
+.poornima-local-service {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 20px;
+    margin: 25px 0;
+
+    background: linear-gradient(
+        120deg,
+        #0f2945,
+        #1e4975,
+        #0f2945
+    );
+
+    background-size: 200% 200%;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    animation: poornimaLocalGradient
+               8s ease infinite;
+}
+
+@keyframes poornimaLocalGradient {
+
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+}
+
+
+/* LOCATION ICON */
+
+.poornima-location-icon {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: #fdba74;
+
+    border-radius: 50%;
+
+    font-size: 25px;
+}
+
+.poornima-location-icon i {
+    animation: poornimaLocationBounce
+               2.5s ease-in-out infinite;
+}
+
+@keyframes poornimaLocationBounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+}
+
+
+/* LOCAL SERVICE TEXT */
+
+.poornima-local-service h4 {
+    margin: 0 0 6px;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    color: #ffffff;
+}
+
+.poornima-local-service span {
+    display: block;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: #dbeafe;
+}
+
+.poornima-local-service strong {
+    color: #ffcf9f;
+    font-weight: 800;
+}
+
+
+/* ============================================
+   TABLET VIEW
+============================================ */
+
+@media screen and (max-width: 1100px) {
+
+    .poornima-about-features {
+        gap: 10px;
+    }
+
+    .poornima-about-feature {
+        padding: 16px 12px;
+        gap: 10px;
+    }
+
+    .poornima-feature-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+    }
+
+}
+
+
+/* ============================================
+   MOBILE VIEW
+============================================ */
+
+@media screen and (max-width: 767px) {
+
+    .poornima-about-intro {
+        font-size: 14px;
+        line-height: 1.75;
+        margin-bottom: 20px;
+    }
+
+    .poornima-about-features {
+        grid-template-columns: 1fr;
+        gap: 11px;
+        margin: 20px 0;
+    }
+
+    .poornima-about-feature {
+        padding: 17px 14px;
+        gap: 14px;
+
+        border-radius: 12px;
+    }
+
+    .poornima-feature-icon {
+        width: 46px;
+        height: 46px;
+
+        font-size: 20px;
+    }
+
+    .poornima-feature-content h4 {
+        font-size: 15px;
+    }
+
+    .poornima-feature-content span {
+        font-size: 13px;
+    }
+
+    .poornima-application-box {
+        padding: 17px 14px;
+    }
+
+    .poornima-application-box h4 {
+        font-size: 15px;
+    }
+
+    .poornima-application-tags {
+        gap: 7px;
+    }
+
+    .poornima-application-tags span {
+        font-size: 11px;
+        padding: 8px 10px;
+    }
+
+    .poornima-local-service {
+        padding: 17px 13px;
+        gap: 12px;
+    }
+
+    .poornima-location-icon {
+        width: 45px;
+        height: 45px;
+
+        font-size: 20px;
+    }
+
+    .poornima-local-service h4 {
+        font-size: 16px;
+    }
+
+    .poornima-local-service span {
+        font-size: 12px;
+    }
+
+}
+
+
+/* ============================================
+   REDUCED MOTION ACCESSIBILITY
+============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .poornima-local-service,
+    .poornima-location-icon i {
+        animation: none;
+    }
+
+    .poornima-about-feature,
+    .poornima-feature-icon,
+    .poornima-application-tags span {
+        transition: none;
+    }
+
+}

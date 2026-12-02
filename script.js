@@ -196,28 +196,7 @@ startHeroSlider();
 
 
 
-// document.getElementById("varshaFooterYear").textContent =
-//     new Date().getFullYear();
 
-// document.getElementById("varshaSimpleForm").addEventListener("submit", function(e) {
-//     e.preventDefault();
-
-//     const mobile = document.getElementById("varshaSimpleMobile").value.trim();
-
-//     if (!/^[0-9]{10}$/.test(mobile)) {
-//         alert("Please enter a valid 10-digit mobile number.");
-//         return;
-//     }
-
-//     const whatsappNumber = "919591222171";
-
-//     const message = "Hello Varsha Safety Nets, I need a callback. My mobile number is " + mobile;
-
-//     window.open(
-//         "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message),
-//         "_blank"
-//     );
-// });
 
 
 

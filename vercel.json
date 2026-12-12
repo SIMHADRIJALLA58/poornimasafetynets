@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "poornimasafetynets.vercel.app"
+        }
+      ],
+      "destination": "https://poornimasafetynets.in/$1",
+      "permanent": true
+    }
+  ]
+}

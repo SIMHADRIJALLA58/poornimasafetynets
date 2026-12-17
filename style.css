@@ -20802,92 +20802,187 @@ a.vft-contact-item:hover .vft-green-icon {
 
 
 
-/* Navbar Logo Text */
+/* ======================================
+   NAVBAR LOGO AND PHONE NUMBER
+====================================== */
+
 .logo-text {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 15px;
+    min-width: 0;
+}
+
+/* Brand Name */
+
+.logo-text .logo-brand {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    justify-content: center;
     gap: 3px;
+    flex-shrink: 0;
 }
 
-.logo-text h2 {
+.logo-text .logo-brand h2 {
     margin: 0;
-    font-size: 25px;
+    padding: 0;
+    font-family: Georgia, serif;
+    font-size: 26px;
     font-weight: 800;
     color: #111111;
-    line-height: 1.1;
+    line-height: 1;
+    letter-spacing: 0.5px;
 }
 
-.logo-text span {
-    font-size: 14px;
-    font-weight: 700;
+.logo-text .logo-brand span {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
     color: #8b1538;
-    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
     line-height: 1.2;
+    white-space: nowrap;
 }
 
-/* Navbar Mobile Number */
+/* Phone Number */
+
 .logo-text .logo-phone {
-    display: inline-flex;
+    display: inline-flex !important;
+    flex-direction: row;
     align-items: center;
-    gap: 6px;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 12px;
+    margin: 0;
+    border-left: 1px solid rgba(139, 21, 56, 0.25);
     color: #8b1538;
-    font-size: 16px;
-    font-weight: 800;
     text-decoration: none;
     white-space: nowrap;
-    letter-spacing: 0.5px;
-    margin-top: 2px;
+    flex-shrink: 0;
 }
 
-.logo-phone i {
-    font-size: 13px;
-    animation: logoPhoneRing 1.5s infinite;
+.logo-text .logo-phone span {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    color: #8b1538;
+    letter-spacing: 0;
+    line-height: 1;
 }
 
-.logo-phone:hover {
+/* Ringing Phone Icon */
+
+.logo-text .logo-phone i {
+    display: inline-block;
+    font-size: 17px;
+    color: #8b1538;
+    transform-origin: center;
+    animation: poornimaPhoneRing 1.5s infinite;
+}
+
+.logo-text .logo-phone:hover span,
+.logo-text .logo-phone:hover i {
     color: #111111;
 }
 
-/* Phone Ring Animation */
-@keyframes logoPhoneRing {
+/* Ring Animation */
+
+@keyframes poornimaPhoneRing {
     0%, 50%, 100% {
-        transform: rotate(0);
+        transform: rotate(0deg);
     }
 
     10%, 30% {
-        transform: rotate(-15deg);
+        transform: rotate(-18deg);
     }
 
     20%, 40% {
-        transform: rotate(15deg);
+        transform: rotate(18deg);
     }
 }
 
-/* Mobile View */
+/* ======================================
+   MOBILE NAVBAR
+====================================== */
+
 @media (max-width: 768px) {
 
     .logo-text {
-        gap: 2px;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center;
+        gap: 7px;
     }
 
-    .logo-text h2 {
-        font-size: 21px;
+    .logo-text .logo-brand {
+        gap: 3px;
     }
 
-    .logo-text span {
-        font-size: 12px;
-        letter-spacing: 1.2px;
+    .logo-text .logo-brand h2 {
+        font-size: 19px;
+        letter-spacing: 0;
+    }
+
+    .logo-text .logo-brand span {
+        font-size: 9px;
+        letter-spacing: 1.8px;
     }
 
     .logo-text .logo-phone {
-        display: inline-flex;
-        font-size: 14px;
-        gap: 5px;
-        letter-spacing: 0.3px;
+        padding: 5px 0 5px 7px;
+        gap: 4px;
+        margin: 0;
     }
 
-    .logo-phone i {
+    .logo-text .logo-phone span {
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 0;
+    }
+
+    .logo-text .logo-phone i {
         font-size: 12px;
+    }
+}
+
+/* Extra Small Mobile Screens */
+
+@media (max-width: 360px) {
+
+    .logo-text {
+        gap: 5px;
+    }
+
+    .logo-text .logo-brand h2 {
+        font-size: 16px;
+    }
+
+    .logo-text .logo-brand span {
+        font-size: 8px;
+        letter-spacing: 1.4px;
+    }
+
+    .logo-text .logo-phone {
+        gap: 3px;
+        padding-left: 5px;
+    }
+
+    .logo-text .logo-phone span {
+        font-size: 11px;
+    }
+
+    .logo-text .logo-phone i {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo-text .logo-phone i {
+        animation: none;
     }
 }
